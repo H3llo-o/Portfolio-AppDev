@@ -8,6 +8,10 @@ public class HomeController : Controller
 {
     public IActionResult Index()
     {
+        return View();
+    }
+    public IActionResult DomPortfolio()
+    {
         var profile = new Profile
             {
                 Name = "John Dominique G. Aquino",
